@@ -2,9 +2,13 @@
 
 Mintlify site for docs.dazie.io. Preview locally with `npx mint dev` from this folder.
 
+## llms.txt
+
+`llms.txt` replaces the one Mintlify generates, so it follows the llms.txt format: a summary line and one section per navigation group. Add a line to it whenever you add a page; Mintlify no longer lists new pages there by itself.
+
 ## Agent proxy (`infra/proxy`)
 
-A Vercel project in front of Mintlify. It serves the `/.well-known/` discovery files (API catalog, OAuth, A2A agent card, ARD) by redirecting to www.dazie.io and api.dazie.io, and it serves AI agents the docs' Agent Surface version through Peec (`middleware.js`).
+A Vercel project in front of Mintlify. It serves the `/.well-known/` discovery files (API catalog, OAuth, A2A agent card, ARD, UCP) by redirecting to www.dazie.io and api.dazie.io, and it serves AI agents the docs' Agent Surface version through Peec (`middleware.js`).
 
 To take it live:
 
