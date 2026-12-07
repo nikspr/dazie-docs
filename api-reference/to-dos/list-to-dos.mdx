@@ -1,0 +1,47 @@
+---
+title: "List to-dos"
+description: "Lists the user's to-dos. Filter them by status."
+---
+
+```http
+GET https://api.dazie.io/v1/todos
+```
+
+## Request
+
+### Query parameters
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `status` | TodoStatus: `open`, `done`, `dropped` | No |  |
+
+## Response
+
+### 200 OK
+
+An array of Todo.
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `[].id` | integer | Yes |  |
+| `[].text` | string | Yes |  |
+| `[].status` | TodoStatus: `open`, `done`, `dropped` | Yes |  |
+| `[].dueDate` | string (date) or null | No |  |
+| `[].sourceCallId` | integer or null | No |  |
+| `[].createdAt` | string (date-time) | No |  |
+
+## Errors
+
+| Status | When |
+|---|---|
+| 400 | The request did not validate |
+| 401 | Missing, invalid or expired access token |
+
+Every error has the shape described in [Errors](/api-reference/introduction#errors).
+
+## Example
+
+```bash
+curl "https://api.dazie.io/v1/todos" \
+  -H "Authorization: Bearer $DAZIE_TOKEN"
+```

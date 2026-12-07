@@ -1,0 +1,48 @@
+---
+title: "Add a to-do"
+description: "Adds a to-do from its text, with an optional due date."
+---
+
+```http
+POST https://api.dazie.io/v1/todos
+```
+
+## Request
+
+### Body
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `text` | string | Yes | 1 to 2000 characters |
+| `dueDate` | string (date) | No | example `2026-10-29` |
+
+## Response
+
+### 201 Created
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `id` | integer | Yes |  |
+| `text` | string | Yes |  |
+| `status` | TodoStatus: `open`, `done`, `dropped` | Yes |  |
+| `dueDate` | string (date) or null | No |  |
+| `sourceCallId` | integer or null | No |  |
+| `createdAt` | string (date-time) | No |  |
+
+## Errors
+
+| Status | When |
+|---|---|
+| 400 | The request did not validate |
+| 401 | Missing, invalid or expired access token |
+
+Every error has the shape described in [Errors](/api-reference/introduction#errors).
+
+## Example
+
+```bash
+curl -X POST "https://api.dazie.io/v1/todos" \
+  -H "Authorization: Bearer $DAZIE_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"text":"<string>"}'
+```

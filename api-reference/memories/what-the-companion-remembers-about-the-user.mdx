@@ -1,0 +1,47 @@
+---
+title: "What the companion remembers about the user"
+description: "Lists what the companion remembers about the user. Filter by memory type."
+---
+
+```http
+GET https://api.dazie.io/v1/memories
+```
+
+## Request
+
+### Query parameters
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `type` | MemoryType: `emotional_state`, `goals`, `relationships`, `insights`, `patterns`, `preferences` | No |  |
+
+## Response
+
+### 200 OK
+
+An array of Memory.
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `[].id` | integer | Yes |  |
+| `[].type` | MemoryType: `emotional_state`, `goals`, `relationships`, `insights`, `patterns`, `preferences` | Yes |  |
+| `[].content` | string | Yes |  |
+| `[].importance` | string or null | No |  |
+| `[].lastReferenced` | string (date-time) or null | No |  |
+| `[].createdAt` | string (date-time) | No |  |
+
+## Errors
+
+| Status | When |
+|---|---|
+| 400 | The request did not validate |
+| 401 | Missing, invalid or expired access token |
+
+Every error has the shape described in [Errors](/api-reference/introduction#errors).
+
+## Example
+
+```bash
+curl "https://api.dazie.io/v1/memories" \
+  -H "Authorization: Bearer $DAZIE_TOKEN"
+```
