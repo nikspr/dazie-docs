@@ -35,6 +35,18 @@ describe("docs proxy middleware", () => {
     assert.equal(await middleware(new Request("https://docs.dazie.io/faq", { headers: bot })), undefined);
   });
 
+  it("leaves a Markdown request to Mintlify when Peec answers with HTML", async () => {
+    const response = await middleware(new Request("https://docs.dazie.io/quickstart", { headers: { ...bot, accept: "text/markdown" } }));
+    assert.equal(response, undefined);
+    assert.equal(calls.length, 1);
+  });
+
+  it("serves Peec's version of a Markdown request when it is Markdown", async () => {
+    globalThis.fetch = async () => new Response("# agent", { status: 200, headers: { "content-type": "text/markdown" } });
+    const response = await middleware(new Request("https://docs.dazie.io/quickstart", { headers: { ...bot, accept: "text/markdown" } }));
+    assert.equal(await response.text(), "# agent");
+  });
+
   it("does nothing without the Peec site credentials", async () => {
     delete process.env.PEEC_SITE_KEY;
     assert.equal(await middleware(new Request("https://docs.dazie.io/faq", { headers: bot })), undefined);

@@ -8,8 +8,14 @@ export const config = { matcher: ["/((?!_mintlify/|_next/|\\.well-known/|api/|mc
 // Pages only: Mintlify's assets, Markdown exports (.md), llms.txt and other files never go to Peec.
 const SURFACE_PATHS = /^\/(?!.*\.[a-z0-9]+$)/i;
 
+// A request for Markdown (Accept: text/markdown) gets Markdown: Agent Surface's version when Peec answers
+// in Markdown, otherwise Mintlify's own Markdown, which it already serves for that header.
 export default async function middleware(request) {
-  return SURFACE_PATHS.test(new URL(request.url).pathname) ? agentSurface(request) : undefined;
+  if (!SURFACE_PATHS.test(new URL(request.url).pathname)) return undefined;
+  const agentVersion = await agentSurface(request);
+  const wantsMarkdown = (request.headers.get("accept") ?? "").includes("text/markdown");
+  if (agentVersion && wantsMarkdown && !/markdown/i.test(agentVersion.headers.get("content-type") ?? "")) return undefined;
+  return agentVersion;
 }
 
 // Below: Peec Agent Surface, ported from the middleware Peec runs on its Vercel test site.
