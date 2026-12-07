@@ -1,0 +1,58 @@
+---
+title: "Complete, drop, reopen or edit a to-do"
+description: "Completes, drops, reopens or edits a to-do by changing its status or its text."
+---
+
+```http
+PATCH https://api.dazie.io/v1/todos/{id}
+```
+
+## Request
+
+### Path parameters
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `id` | integer | Yes |  |
+
+### Body
+
+Send at least 1 of these fields.
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `status` | TodoStatus: `open`, `done`, `dropped` | No |  |
+| `text` | string | No | 1 to 2000 characters |
+| `dueDate` | string (date) or null | No | example `2026-10-29` |
+
+## Response
+
+### 200 OK
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `id` | integer | Yes |  |
+| `text` | string | Yes |  |
+| `status` | TodoStatus: `open`, `done`, `dropped` | Yes |  |
+| `dueDate` | string (date) or null | No |  |
+| `sourceCallId` | integer or null | No |  |
+| `createdAt` | string (date-time) | No |  |
+
+## Errors
+
+| Status | When |
+|---|---|
+| 400 | The request did not validate |
+| 401 | Missing, invalid or expired access token |
+| 404 | Not found, or not this user's |
+
+Every error has the shape described in [Errors](/api-reference/introduction#errors).
+
+## Example
+
+```bash
+curl -X PATCH "https://api.dazie.io/v1/todos/1" \
+  -H "Authorization: Bearer $DAZIE_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"status":"open"}'
+```

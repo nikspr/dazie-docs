@@ -1,0 +1,38 @@
+---
+title: "The signed-in user"
+description: "Returns the signed-in user. Every dazie API request acts as this one user."
+---
+
+```http
+GET https://api.dazie.io/v1/me
+```
+
+## Response
+
+### 200 OK
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `id` | string (uuid) | Yes |  |
+| `email` | string | Yes |  |
+| `name` | string or null | No |  |
+| `timezone` | string or null | No |  |
+| `onboarded` | boolean | Yes |  |
+| `companion` | object or null | No |  |
+| `companion.name` | string | No |  |
+
+## Errors
+
+| Status | When |
+|---|---|
+| 401 | Missing, invalid or expired access token |
+| 404 | Not found, or not this user's |
+
+Every error has the shape described in [Errors](/api-reference/introduction#errors).
+
+## Example
+
+```bash
+curl "https://api.dazie.io/v1/me" \
+  -H "Authorization: Bearer $DAZIE_TOKEN"
+```

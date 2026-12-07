@@ -62,7 +62,43 @@
       },
       {
         "group": "API reference",
-        "openapi": "api-reference/openapi.json"
+        "pages": [
+          {
+            "group": "Account",
+            "pages": [
+              "api-reference/account/the-signed-in-user"
+            ]
+          },
+          {
+            "group": "Journal",
+            "pages": [
+              "api-reference/journal/list-journal-entries-newest-first",
+              "api-reference/journal/write-a-journal-entry-in-the-users-own-words",
+              "api-reference/journal/read-one-journal-entry-in-full"
+            ]
+          },
+          {
+            "group": "To-dos",
+            "pages": [
+              "api-reference/to-dos/list-to-dos",
+              "api-reference/to-dos/add-a-to-do",
+              "api-reference/to-dos/complete-drop-reopen-or-edit-a-to-do"
+            ]
+          },
+          {
+            "group": "Memories",
+            "pages": [
+              "api-reference/memories/what-the-companion-remembers-about-the-user",
+              "api-reference/memories/tell-the-companion-something-to-remember"
+            ]
+          },
+          {
+            "group": "Calls",
+            "pages": [
+              "api-reference/calls/when-dazie-is-set-to-call-the-user"
+            ]
+          }
+        ]
       },
       {
         "group": "Account",

@@ -1,0 +1,52 @@
+---
+title: "Write a journal entry in the user's own words"
+description: "Writes a journal entry in the user's own words and returns the new entry."
+---
+
+```http
+POST https://api.dazie.io/v1/journal-entries
+```
+
+## Request
+
+### Body
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `title` | string | Yes | 1 to 200 characters |
+| `content` | string | Yes | 1 to 20000 characters |
+| `mood` | string | No | 0 to 50 characters |
+| `tags` | array of string | No | at most 20 items |
+
+## Response
+
+### 201 Created
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `id` | integer | Yes |  |
+| `title` | string | Yes |  |
+| `createdAt` | string (date-time) | Yes |  |
+| `mood` | string or null | No |  |
+| `tags` | array of string | Yes |  |
+| `summary` | string or null | No |  |
+| `fromCall` | boolean | Yes |  |
+
+## Errors
+
+| Status | When |
+|---|---|
+| 400 | The request did not validate |
+| 401 | Missing, invalid or expired access token |
+| 409 | The user has not finished onboarding at app.dazie.io |
+
+Every error has the shape described in [Errors](/api-reference/introduction#errors).
+
+## Example
+
+```bash
+curl -X POST "https://api.dazie.io/v1/journal-entries" \
+  -H "Authorization: Bearer $DAZIE_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"title":"<string>","content":"<string>"}'
+```

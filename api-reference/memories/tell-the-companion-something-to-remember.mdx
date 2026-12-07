@@ -1,0 +1,50 @@
+---
+title: "Tell the companion something to remember"
+description: "Tells the companion something to remember, given as a memory type and its content."
+---
+
+```http
+POST https://api.dazie.io/v1/memories
+```
+
+## Request
+
+### Body
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `type` | MemoryType: `emotional_state`, `goals`, `relationships`, `insights`, `patterns`, `preferences` | Yes |  |
+| `content` | string | Yes | 1 to 20000 characters |
+| `importance` | `high`, `medium`, `low` | No | default `medium` |
+
+## Response
+
+### 201 Created
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `id` | integer | Yes |  |
+| `type` | MemoryType: `emotional_state`, `goals`, `relationships`, `insights`, `patterns`, `preferences` | Yes |  |
+| `content` | string | Yes |  |
+| `importance` | string or null | No |  |
+| `lastReferenced` | string (date-time) or null | No |  |
+| `createdAt` | string (date-time) | No |  |
+
+## Errors
+
+| Status | When |
+|---|---|
+| 400 | The request did not validate |
+| 401 | Missing, invalid or expired access token |
+| 409 | The user has not finished onboarding at app.dazie.io |
+
+Every error has the shape described in [Errors](/api-reference/introduction#errors).
+
+## Example
+
+```bash
+curl -X POST "https://api.dazie.io/v1/memories" \
+  -H "Authorization: Bearer $DAZIE_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"type":"emotional_state","content":"<string>"}'
+```

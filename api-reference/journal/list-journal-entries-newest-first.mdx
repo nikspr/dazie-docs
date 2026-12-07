@@ -1,0 +1,50 @@
+---
+title: "List journal entries, newest first"
+description: "Lists the user's journal entries, newest first. Filter with since and query, and cap the result with limit."
+---
+
+```http
+GET https://api.dazie.io/v1/journal-entries
+```
+
+## Request
+
+### Query parameters
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `limit` | integer | No | 1 to 100. default `20` |
+| `since` | string (date) | No | Only entries created on or after this date. example `2026-10-29` |
+| `query` | string | No | Only entries whose title, text, summary, tags or insights mention this, case-insensitive. 0 to 200 characters |
+
+## Response
+
+### 200 OK
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `total` | integer | Yes |  |
+| `entries` | array of JournalEntrySummary | Yes |  |
+| `entries[].id` | integer | Yes |  |
+| `entries[].title` | string | Yes |  |
+| `entries[].createdAt` | string (date-time) | Yes |  |
+| `entries[].mood` | string or null | No |  |
+| `entries[].tags` | array of string | Yes |  |
+| `entries[].summary` | string or null | No |  |
+| `entries[].fromCall` | boolean | Yes |  |
+
+## Errors
+
+| Status | When |
+|---|---|
+| 400 | The request did not validate |
+| 401 | Missing, invalid or expired access token |
+
+Every error has the shape described in [Errors](/api-reference/introduction#errors).
+
+## Example
+
+```bash
+curl "https://api.dazie.io/v1/journal-entries" \
+  -H "Authorization: Bearer $DAZIE_TOKEN"
+```

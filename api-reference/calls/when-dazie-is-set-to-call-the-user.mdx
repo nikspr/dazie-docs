@@ -1,0 +1,36 @@
+---
+title: "When dazie is set to call the user"
+description: "Lists when dazie is set to call the user for a scheduled check-in."
+---
+
+```http
+GET https://api.dazie.io/v1/schedules
+```
+
+## Response
+
+### 200 OK
+
+An array of CallSchedule.
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `[].id` | integer | Yes |  |
+| `[].timeOfDay` | string | Yes | example `20:00` |
+| `[].daysOfWeek` | array of integer | Yes | 0 = Sunday |
+| `[].active` | boolean | Yes |  |
+
+## Errors
+
+| Status | When |
+|---|---|
+| 401 | Missing, invalid or expired access token |
+
+Every error has the shape described in [Errors](/api-reference/introduction#errors).
+
+## Example
+
+```bash
+curl "https://api.dazie.io/v1/schedules" \
+  -H "Authorization: Bearer $DAZIE_TOKEN"
+```

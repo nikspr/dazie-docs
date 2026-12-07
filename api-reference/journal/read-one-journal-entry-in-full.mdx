@@ -1,0 +1,56 @@
+---
+title: "Read one journal entry in full"
+description: "Reads one journal entry in full by its id. Set include_transcript to get the conversation transcript as well."
+---
+
+```http
+GET https://api.dazie.io/v1/journal-entries/{id}
+```
+
+## Request
+
+### Path parameters
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `id` | integer | Yes |  |
+
+### Query parameters
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `include_transcript` | boolean | No | default `false` |
+
+## Response
+
+### 200 OK
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `id` | integer | Yes |  |
+| `title` | string | Yes |  |
+| `content` | string | Yes |  |
+| `summary` | string or null | No |  |
+| `mood` | string or null | No |  |
+| `tags` | array of string or null | No |  |
+| `insights` | any | No |  |
+| `callLogId` | integer or null | No |  |
+| `createdAt` | string (date-time) | Yes |  |
+| `transcript` | string or null | No | Only with include_transcript=true |
+
+## Errors
+
+| Status | When |
+|---|---|
+| 400 | The request did not validate |
+| 401 | Missing, invalid or expired access token |
+| 404 | Not found, or not this user's |
+
+Every error has the shape described in [Errors](/api-reference/introduction#errors).
+
+## Example
+
+```bash
+curl "https://api.dazie.io/v1/journal-entries/1" \
+  -H "Authorization: Bearer $DAZIE_TOKEN"
+```
