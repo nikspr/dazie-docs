@@ -1,0 +1,57 @@
+# dazie docs
+
+> dazie is a voice-first journaling companion. You talk, it listens, and it turns the conversation into a journal entry, insights and follow-ups. These docs cover using dazie, connecting an AI assistant, and the REST API for one signed-in user's journal, to-dos and memories.
+
+## Get started
+
+- [What is dazie?](https://docs.dazie.io/index.md): dazie is a voice-first journaling companion. You talk, it listens, and it turns the conversation into a journal entry, insights and follow-ups.
+- [Quickstart](https://docs.dazie.io/quickstart.md): Create your dazie account, set up your companion and start your first conversation in about five minutes.
+- [How dazie works](https://docs.dazie.io/how-dazie-works.md): What happens during and after a dazie conversation: listening, follow-up questions, the written entry, insight extraction and long-term memory.
+
+## Guides
+
+- [Voice journaling](https://docs.dazie.io/guides/voice-journaling.md): How voice journaling with dazie works, why speaking is easier than writing, and how to get a better entry out of each conversation.
+- [Journaling prompts](https://docs.dazie.io/guides/journaling-prompts.md): Voice journaling prompts for daily reflection, stress, gratitude, goals and relationships that you can use with dazie or on your own.
+- [Your companion](https://docs.dazie.io/guides/your-companion.md): Shape your dazie companion's name, personality, purpose and focus during onboarding.
+- [Insights and patterns](https://docs.dazie.io/guides/insights-and-patterns.md): How dazie finds themes, moods and recurring patterns across your voice journal entries, and how to use them.
+- [Memory](https://docs.dazie.io/guides/memory.md): What dazie remembers between conversations, how memory is used, and how to see or remove what it knows.
+- [Follow-ups](https://docs.dazie.io/guides/follow-ups.md): dazie captures the to-dos and intentions you mention while voice journaling and brings them back in later conversations.
+- [Scheduled calls](https://docs.dazie.io/guides/scheduled-calls.md): dazie's scheduled phone check-ins: how they work, how to set one up, and what each plan includes.
+- [Building a journaling habit](https://docs.dazie.io/guides/building-a-habit.md): Practical ways to make voice journaling with dazie stick, from picking a time to keeping conversations short.
+- [Connect your AI assistant](https://docs.dazie.io/guides/connect-ai-assistant.md): Connect Claude or any MCP client to your dazie journal, and let other agents ask dazie about it.
+- [AI voice journaling for personal reflection](https://docs.dazie.io/guides/ai-voice-journaling.md): How voice-first AI journaling works, what memory and follow-up questions add, and how dazie's scheduled phone check-ins turn a conversation into a journal entry.
+- [AI-guided journaling for personal reflection](https://docs.dazie.io/guides/ai-guided-journaling.md): What AI guidance adds to a journal, what to compare when you choose a tool, and how dazie handles follow-up questions, memory, insights and your data.
+- [AI journaling companions for habit building](https://docs.dazie.io/guides/ai-journaling-companions-habits.md): How an AI journaling companion helps a reflection habit stick: a scheduled call as the cue, memory between conversations, and follow-ups that come back.
+
+## Developers
+
+- [Authentication](https://docs.dazie.io/auth.md): How the dazie CLI, SDK, API and MCP server sign in as a user: OAuth 2.1 with PKCE and dynamic client registration.
+- [API overview](https://docs.dazie.io/api-reference/introduction.md): The dazie REST API: read and write one signed-in user's journal, to-dos and companion memories.
+
+## API reference
+
+- [The signed-in user](https://docs.dazie.io/api-reference/account/the-signed-in-user.md): Returns the signed-in user. Every dazie API request acts as this one user.
+- [List journal entries, newest first](https://docs.dazie.io/api-reference/journal/list-journal-entries-newest-first.md): Lists the user's journal entries, newest first. Filter with since and query, and cap the result with limit.
+- [Write a journal entry in the user's own words](https://docs.dazie.io/api-reference/journal/write-a-journal-entry-in-the-users-own-words.md): Writes a journal entry in the user's own words and returns the new entry.
+- [Read one journal entry in full](https://docs.dazie.io/api-reference/journal/read-one-journal-entry-in-full.md): Reads one journal entry in full by its id. Set include_transcript to get the conversation transcript as well.
+- [List to-dos](https://docs.dazie.io/api-reference/to-dos/list-to-dos.md): Lists the user's to-dos. Filter them by status.
+- [Add a to-do](https://docs.dazie.io/api-reference/to-dos/add-a-to-do.md): Adds a to-do from its text, with an optional due date.
+- [Complete, drop, reopen or edit a to-do](https://docs.dazie.io/api-reference/to-dos/complete-drop-reopen-or-edit-a-to-do.md): Completes, drops, reopens or edits a to-do by changing its status or its text.
+- [What the companion remembers about the user](https://docs.dazie.io/api-reference/memories/what-the-companion-remembers-about-the-user.md): Lists what the companion remembers about the user. Filter by memory type.
+- [Tell the companion something to remember](https://docs.dazie.io/api-reference/memories/tell-the-companion-something-to-remember.md): Tells the companion something to remember, given as a memory type and its content.
+- [When dazie is set to call the user](https://docs.dazie.io/api-reference/calls/when-dazie-is-set-to-call-the-user.md): Lists when dazie is set to call the user for a scheduled check-in.
+
+## Account
+
+- [Data and privacy](https://docs.dazie.io/account/data-and-privacy.md): What dazie stores from your voice journaling conversations, where it is stored, who processes it, and what dazie never does with it.
+- [Export and delete](https://docs.dazie.io/account/export-and-delete.md): How to get a copy of your dazie journal, remove entries or memories, and delete your account and all its data.
+
+## Help
+
+- [FAQ](https://docs.dazie.io/faq.md): Answers to common questions about dazie, the voice-first AI journaling companion.
+- [Troubleshooting](https://docs.dazie.io/troubleshooting.md): Fixes for common dazie problems: chat not answering, missing journal entries, sign-in and connecting an AI assistant.
+
+## Optional
+
+- [OpenAPI spec](https://docs.dazie.io/api-reference/openapi.json): The dazie REST API as an OpenAPI document.
+- [Full docs in one file](https://docs.dazie.io/llms-full.txt): Every page of these docs as Markdown.

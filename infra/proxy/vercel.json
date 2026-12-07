@@ -56,6 +56,11 @@
       "source": "/.well-known/ai-catalog.json",
       "destination": "https://www.dazie.io/.well-known/ai-catalog.json",
       "permanent": false
+    },
+    {
+      "source": "/.well-known/ucp",
+      "destination": "https://api.dazie.io/.well-known/ucp",
+      "permanent": false
     }
   ],
   "rewrites": [

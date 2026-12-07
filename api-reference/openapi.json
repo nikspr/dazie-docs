@@ -61,7 +61,8 @@
           "404": {
             "$ref": "#/components/responses/NotFound"
           }
-        }
+        },
+        "description": "Returns the signed-in user. Every dazie API request acts as this one user."
       }
     },
     "/journal-entries": {
@@ -134,7 +135,8 @@
           "401": {
             "$ref": "#/components/responses/Unauthorized"
           }
-        }
+        },
+        "description": "Lists the user's journal entries, newest first. Filter with since and query, and cap the result with limit."
       },
       "post": {
         "operationId": "createJournalEntry",
@@ -172,7 +174,8 @@
           "409": {
             "$ref": "#/components/responses/OnboardingRequired"
           }
-        }
+        },
+        "description": "Writes a journal entry in the user's own words and returns the new entry."
       }
     },
     "/journal-entries/{id}": {
@@ -220,7 +223,8 @@
           "404": {
             "$ref": "#/components/responses/NotFound"
           }
-        }
+        },
+        "description": "Reads one journal entry in full by its id. Set include_transcript to get the conversation transcript as well."
       }
     },
     "/todos": {
@@ -259,7 +263,8 @@
           "401": {
             "$ref": "#/components/responses/Unauthorized"
           }
-        }
+        },
+        "description": "Lists the user's to-dos. Filter them by status."
       },
       "post": {
         "operationId": "addTodo",
@@ -309,7 +314,8 @@
           "401": {
             "$ref": "#/components/responses/Unauthorized"
           }
-        }
+        },
+        "description": "Adds a to-do from its text, with an optional due date."
       }
     },
     "/todos/{id}": {
@@ -378,7 +384,8 @@
           "404": {
             "$ref": "#/components/responses/NotFound"
           }
-        }
+        },
+        "description": "Completes, drops, reopens or edits a to-do by changing its status or its text."
       }
     },
     "/memories": {
@@ -417,7 +424,8 @@
           "401": {
             "$ref": "#/components/responses/Unauthorized"
           }
-        }
+        },
+        "description": "Lists what the companion remembers about the user. Filter by memory type."
       },
       "post": {
         "operationId": "addMemory",
@@ -478,7 +486,8 @@
           "409": {
             "$ref": "#/components/responses/OnboardingRequired"
           }
-        }
+        },
+        "description": "Tells the companion something to remember, given as a memory type and its content."
       }
     },
     "/schedules": {
@@ -505,7 +514,8 @@
           "401": {
             "$ref": "#/components/responses/Unauthorized"
           }
-        }
+        },
+        "description": "Lists when dazie is set to call the user for a scheduled check-in."
       }
     }
   },

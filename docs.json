@@ -97,7 +97,8 @@
       "canonical": "https://docs.dazie.io",
       "og:image": "https://www.dazie.io/assets/logo/og-image.png",
       "og:type": "website",
-      "twitter:card": "summary_large_image"
+      "twitter:card": "summary_large_image",
+      "robots": "max-snippet:-1"
     }
   },
   "footer": {
