@@ -5,7 +5,7 @@
 ## Get started
 
 - [What is dazie?](https://docs.dazie.io/index.md): dazie is a voice-first journaling companion. You talk, it listens, and it turns the conversation into a journal entry, insights and follow-ups.
-- [Quickstart](https://docs.dazie.io/quickstart.md): Create your dazie account, set up your companion and start your first conversation in about five minutes.
+- [Quickstart](https://docs.dazie.io/quickstart.md): Sign in or join the dazie waitlist, then start a conversation without a phone number.
 - [How dazie works](https://docs.dazie.io/how-dazie-works.md): What happens during and after a dazie conversation: listening, follow-up questions, the written entry, insight extraction and long-term memory.
 
 ## Guides
@@ -16,7 +16,7 @@
 - [Insights and patterns](https://docs.dazie.io/guides/insights-and-patterns.md): How dazie finds themes, moods and recurring patterns across your voice journal entries, and how to use them.
 - [Memory](https://docs.dazie.io/guides/memory.md): What dazie remembers between conversations, how memory is used, and how to see or remove what it knows.
 - [Follow-ups](https://docs.dazie.io/guides/follow-ups.md): dazie captures the to-dos and intentions you mention while voice journaling and brings them back in later conversations.
-- [Scheduled calls](https://docs.dazie.io/guides/scheduled-calls.md): dazie's scheduled phone check-ins: how they work, how to set one up, and what each plan includes.
+- [Scheduled calls](https://docs.dazie.io/guides/scheduled-calls.md): Scheduled calls are on hold. Learn how to start a reflection without a phone number.
 - [Building a journaling habit](https://docs.dazie.io/guides/building-a-habit.md): Practical ways to make voice journaling with dazie stick, from picking a time to keeping conversations short.
 - [Connect your AI assistant](https://docs.dazie.io/guides/connect-ai-assistant.md): Connect Claude or any MCP client to your dazie journal, and let other agents ask dazie about it.
 - [AI voice journaling for personal reflection](https://docs.dazie.io/guides/ai-voice-journaling.md): How voice-first AI journaling works, what memory and follow-up questions add, and how dazie's scheduled phone check-ins turn a conversation into a journal entry.
