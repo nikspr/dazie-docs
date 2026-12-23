@@ -25,4 +25,4 @@ Send the token as `Authorization: Bearer <token>`. Requests without a valid toke
 
 ## Accounts
 
-Agents can't create dazie accounts. A person signs up at [app.dazie.io](https://app.dazie.io/) with an email address and password, confirms it by email and finishes onboarding. Until then, writes return `onboarding_required`.
+New accounts are by invitation. [Sign in](https://app.dazie.io/auth?tab=signin) or [join the waitlist](https://app.dazie.io/auth?tab=waitlist). A request to join the waitlist grants no journal access. An uninvited account can receive `403` even with a valid token. An invited user must finish [onboarding](/quickstart) before writing entries. Until then, writes return `onboarding_required`.

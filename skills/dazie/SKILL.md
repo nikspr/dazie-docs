@@ -20,7 +20,7 @@ All four act as one signed-in user and see only that user's data.
 
 ## Set up
 
-1. The user needs a dazie account with onboarding finished, at https://app.dazie.io. Writes return `onboarding_required` (HTTP 409) until then. You cannot create the account for them.
+1. Existing members [sign in](https://app.dazie.io/auth?tab=signin) and finish onboarding. New users [join the waitlist](https://app.dazie.io/auth?tab=waitlist). Only with explicit permission for their email, call `dazie_join_waitlist` on https://www.dazie.io/agents/mcp/public with `{"email":"person@example.com","consent":true}`. This cannot create an account or authorize journal access. Never ask for a password. Scheduled calls are on hold.
 2. Sign in: `npx dazie login`. It opens the browser, the user approves, and the token is saved to `~/.config/dazie/credentials.json`. The user has to click; tell them a browser tab is waiting. In CI or a sandbox without a browser, ask the user for a token and set `DAZIE_TOKEN`.
 3. Check: `npx dazie whoami --json` returns `onboarded: true`.
 

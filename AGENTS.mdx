@@ -18,6 +18,10 @@ description: "What agents can read and call on docs.dazie.io and api.dazie.io."
 
 Everything that touches user data needs the user's OAuth token. See [Authentication](/auth).
 
-## What is not here
+## Account access
 
-Agents can't create accounts, delete data, place calls or change a user's schedule. People sign up at [app.dazie.io](https://app.dazie.io/).
+New accounts are by invitation. [Sign in](https://app.dazie.io/auth?tab=signin) or [join the waitlist](https://app.dazie.io/auth?tab=waitlist).
+
+An agent may request an invitation only with the user's explicit permission for a chosen email. Call `dazie_join_waitlist` on [the public website MCP server](https://www.dazie.io/agents/mcp/public) or WebMCP on the website or app sign-in page. Pass `{"email":"person@example.com","consent":true}`. The [public HTTP API](https://www.dazie.io/agents/api/public/v1/openapi.json) accepts the same JSON with `POST /agents/api/public/v1/waitlist` on `www.dazie.io`.
+
+A successful request returns `waitlisted`. It grants no access to the user's account or journal. Never request a password. Agents cannot create accounts, place calls or change the user's schedule.
