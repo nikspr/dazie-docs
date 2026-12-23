@@ -1,16 +1,16 @@
 # dazie docs
 
-> dazie is a voice-first journaling companion. You talk, it listens, and it turns the conversation into a journal entry, insights and follow-ups. These docs cover using dazie, connecting an AI assistant, and the REST API for one signed-in user's journal, to-dos and memories.
+> Sign in or join the dazie waitlist. Learn how to chat with your companion and save a journal entry while scheduled calls are on hold. These docs cover using dazie, connecting an AI assistant, and the REST API for one signed-in user's journal, to-dos and memories.
 
 ## Get started
 
-- [What is dazie?](https://docs.dazie.io/index.md): dazie is a voice-first journaling companion. You talk, it listens, and it turns the conversation into a journal entry, insights and follow-ups.
+- [What is dazie?](https://docs.dazie.io/index.md): Sign in or join the dazie waitlist. Learn how to chat with your companion and save a journal entry while scheduled calls are on hold.
 - [Quickstart](https://docs.dazie.io/quickstart.md): Sign in or join the dazie waitlist, then start a conversation without a phone number.
-- [How dazie works](https://docs.dazie.io/how-dazie-works.md): What happens during and after a dazie conversation: listening, follow-up questions, the written entry, insight extraction and long-term memory.
+- [How dazie works](https://docs.dazie.io/how-dazie-works.md): What happens during and after a completed voice call: listening, follow-up questions, the written entry, insight extraction and long-term memory.
 
 ## Guides
 
-- [Voice journaling](https://docs.dazie.io/guides/voice-journaling.md): How voice journaling with dazie works, why speaking is easier than writing, and how to get a better entry out of each conversation.
+- [Voice journaling](https://docs.dazie.io/guides/voice-journaling.md): How a completed voice call becomes a journal entry and how to reflect in chat while scheduled calls are on hold.
 - [Journaling prompts](https://docs.dazie.io/guides/journaling-prompts.md): Voice journaling prompts for daily reflection, stress, gratitude, goals and relationships that you can use with dazie or on your own.
 - [Your companion](https://docs.dazie.io/guides/your-companion.md): Shape your dazie companion's name, personality, purpose and focus during onboarding.
 - [Insights and patterns](https://docs.dazie.io/guides/insights-and-patterns.md): How dazie finds themes, moods and recurring patterns across your voice journal entries, and how to use them.
