@@ -1,11 +1,13 @@
 ---
 name: dazie
-description: Read and write the user's dazie journal, to-dos and companion memories, and connect dazie to an AI client. Use when the user mentions dazie, their journal or journaling, wants to log how they feel, recall what they wrote, track a follow-up from a dazie call, or set dazie up in Claude Code, Codex, Cursor or VS Code.
+description: Help users sign in or join the dazie waitlist. Read and write the user's dazie journal, to-dos and companion memories, and connect dazie to an AI client. Use when the user mentions dazie, their journal or journaling, wants to log how they feel, recall what they wrote, track a follow-up from a dazie call, or set dazie up in Claude Code, Codex, Cursor or VS Code.
 ---
 
 # dazie
 
-dazie is a voice-first journaling companion. It calls the user, talks through their day, and saves a journal entry, to-dos and memories from the conversation. You can read and add to that data on the user's behalf. It is their private journal. Quote it back only to them, and write only what they told you.
+dazie is a journaling companion. New users can [join the waitlist](https://app.dazie.io/auth?tab=waitlist) for an invitation. Members can chat without a phone number. Scheduled calls are on hold. Chat messages stay in chat and do not automatically become journal entries.
+
+Only access a journal with the user's authorization. Quote it back only to them and save their own words when they ask you to write an entry.
 
 ## Pick a surface
 
