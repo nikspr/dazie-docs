@@ -1,21 +1,23 @@
 ---
 "og:type": "article"
 title: "Data and privacy"
-description: "What dazie stores from your voice journaling conversations, where it is stored, who processes it, and what dazie never does with it."
+description: "What dazie stores in your journal and what you send to OpenAI for transcription or a follow-up question."
 ---
-
-Your journal is private. This page explains what dazie keeps and why.
 
 ## What dazie stores
 
-- Your account details (email, name, onboarding answers)
-- Conversation transcripts and the journal entries written from them
-- Insights, follow-ups and memories derived from your entries
-- Your companion settings
+dazie stores account and journal data in Supabase in Frankfurt, Germany. This includes your email, name or nickname, companion settings and saved journal entries. Chat messages and [memories](/guides/memory) are separate from entries. Earlier phone conversations may also have transcripts, insights and follow-ups.
 
-## Where it is stored
+## Voice notes and AI questions
 
-Account and journal data are stored in the EU (Frankfurt). Conversations are processed by AI providers to transcribe speech, run the conversation and write your entry.
+- **Record a note** lets you listen to the recording in your browser. Choose **Discard** to start over.
+- **Transcribe** sends your recording to OpenAI to produce text. dazie doesn't store your audio.
+- **Ask me a question** sends the text of your draft to OpenAI for a follow-up question.
+- **Save entry** keeps the title and words you chose. You can also type and save directly without using transcription or AI questions.
+
+## Chat and connected assistants
+
+Messages you send in **Chat** are processed to generate replies. Choosing **Use in journal** opens a draft from one of your messages. A [connected assistant](/guides/connect-ai-assistant) can read and add entries after you approve access.
 
 ## What dazie never does
 

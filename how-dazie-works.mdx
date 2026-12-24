@@ -1,26 +1,30 @@
 ---
 "og:type": "article"
 title: "How dazie works"
-description: "What happens during and after a dazie conversation: listening, follow-up questions, the written entry, insight extraction and long-term memory."
+description: "How drafts become journal entries, when dazie uses OpenAI, and how chat and memories stay separate."
 ---
 
-You can [start a chat](/quickstart) without a phone number. Chat messages stay in chat. The steps below describe how a completed voice call becomes a journal entry. [Scheduled calls](/guides/scheduled-calls) are on hold.
+A journal entry starts as a draft. You decide what goes into it, whether to ask a question and when to save.
 
-## During the conversation
+## From draft to entry
 
-dazie listens and responds in real time. It is designed to ask more than it talks. Most of its turns are a single question that either goes deeper on what you just said ("what made that hard?") or connects it to something you mentioned before ("is this the same project you were stuck on last week?").
+- **Write** as often as you like. You can save typed text directly.
+- **Record** a [voice note](/guides/voice-journaling) of up to 90 seconds. Listen before you choose **Transcribe**. OpenAI turns the audio into editable text. dazie doesn't store the recording.
+- **Ask me a question** sends the draft to OpenAI for one optional follow-up. If you answer, **Add to entry** appends your words. You can edit the result before saving.
+- **Save entry** puts the title and text in your private journal in Supabase. You can search, edit or remove your own entries in **Journal**.
 
-It won't lecture, diagnose or give unrequested advice. If you ask for its view, it will give one.
+[Your plan](/account/plans) sets separate limits for questions and transcriptions. You can keep writing when either limit runs out.
 
-## After the conversation
+## Chat and memory
 
-When you end the conversation, dazie:
+Open **Chat** for a conversation. To turn your own message into a draft, select **Use in journal**. Chat messages do not automatically become journal entries.
 
-1. **Writes your entry.** The transcript becomes a readable journal entry in the first person, keeping your phrasing where it matters.
-2. **Extracts insights.** Recurring themes, mood, energy and the things you return to. See [Insights and patterns](/guides/insights-and-patterns).
-3. **Updates memory.** New people, projects, goals and events get stored so future conversations can refer to them. See [Memory](/guides/memory).
-4. **Captures follow-ups.** Anything you said you'd do becomes a follow-up. See [Follow-ups](/guides/follow-ups).
+[Memories](/guides/memory) let you choose details dazie can bring up in chat. Saving a written entry doesn't add a memory. After saving, choose **Choose what dazie remembers** to add one.
 
-## What dazie is not
+## Calls
 
-dazie is a reflection tool, not a therapist or a medical service. If you are in crisis, contact a local emergency number or a crisis line.
+[Scheduled phone calls](/guides/scheduled-calls) are on hold. The recordings on the website are scripted examples. If you already have entries from calls, they can include transcripts, [insights](/guides/insights-and-patterns) and [follow-ups](/guides/follow-ups).
+
+## Getting support
+
+dazie is a reflection tool. If you are in crisis, contact a local emergency number or a crisis line.
