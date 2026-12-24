@@ -42,7 +42,7 @@
     {
       name: "search_dazie_docs",
       title: "Search the dazie docs",
-      description: "Search dazie's documentation: setup, the companion, scheduled calls, memory, insights, follow-ups, privacy, the REST API and connecting an AI assistant. Returns the matching sections with the page each one comes from.",
+      description: "Search dazie's documentation: signup, voice notes, journal entries, chat, memory, plans, phone updates, privacy, the REST API and connecting an AI assistant. Returns the matching sections with the page each one comes from.",
       inputSchema: { type: "object", properties: { query: { type: "string", description: "What to look for, in a few words." } }, required: ["query"] },
       annotations: { readOnlyHint: true },
       async execute({ query }) {
@@ -66,7 +66,7 @@
     {
       name: "read_dazie_docs_page",
       title: "Read a dazie docs page",
-      description: "Read one page of docs.dazie.io as Markdown, for example /quickstart, /guides/scheduled-calls or /api-reference/introduction. Without a path, lists every page.",
+      description: "Read one page of docs.dazie.io as Markdown, for example /quickstart, /account/plans or /api-reference/introduction. Without a path, lists every page.",
       inputSchema: { type: "object", properties: { path: { type: "string", description: "Path on docs.dazie.io, starting with /. Omit to list the pages." } } },
       annotations: { readOnlyHint: true },
       async execute({ path } = {}) {

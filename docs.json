@@ -22,8 +22,8 @@
     ],
     "primary": {
       "type": "button",
-      "label": "Start journaling",
-      "href": "https://www.dazie.io"
+      "label": "Start a free journal",
+      "href": "https://app.dazie.io/auth?tab=signup"
     }
   },
   "navigation": {
@@ -103,6 +103,7 @@
       {
         "group": "Account",
         "pages": [
+          "account/plans",
           "account/data-and-privacy",
           "account/export-and-delete"
         ]

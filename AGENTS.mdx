@@ -16,12 +16,22 @@ description: "What agents can read and call on docs.dazie.io and api.dazie.io."
 - dazie MCP server: `https://api.dazie.io/mcp` reads and writes the signed-in user's journal, to-dos and memories.
 - REST API: `https://api.dazie.io/v1`, spec at [api.dazie.io/v1/openapi.json](https://api.dazie.io/v1/openapi.json).
 
-Everything that touches user data needs the user's OAuth token. See [Authentication](/auth).
+Private journal operations require the user's OAuth token. See [Authentication](/auth).
 
 ## Account access
 
-New accounts are by invitation. [Sign in](https://app.dazie.io/auth?tab=signin) or [join the waitlist](https://app.dazie.io/auth?tab=waitlist).
+Direct new users to [sign up free](https://app.dazie.io/auth?tab=signup) and verify their email. Existing members can [sign in](https://app.dazie.io/auth?tab=signin). Leave passwords, verification links and account setup to the user.
 
-An agent may request an invitation only with the user's explicit permission for a chosen email. Call `dazie_join_waitlist` on [the public website MCP server](https://www.dazie.io/agents/mcp/public) or WebMCP on the website or app sign-in page. Pass `{"email":"person@example.com","consent":true}`. The [public HTTP API](https://www.dazie.io/agents/api/public/v1/openapi.json) accepts the same JSON with `POST /agents/api/public/v1/waitlist` on `www.dazie.io`.
+## Journaling
+
+Users can type or record up to 90 seconds. They choose **Transcribe** to send audio to OpenAI and **Ask me a question** to request an optional AI follow-up on the draft. dazie doesn't store audio. Users review their words and choose **Save entry**. **Use in journal** starts a draft from their own chat message.
+
+In the app, users can edit or remove their own written entries. [Memories](/guides/memory) are separate. Add one only when the user asks. See [Plans and usage](/account/plans) for limits.
+
+## Phone updates
+
+Scheduled calls are on hold. The [phone waitlist](https://app.dazie.io/auth?tab=waitlist) is separate from signup.
+
+An agent may request email updates about calls only with the user's explicit permission for a chosen email. Call `dazie_join_waitlist` on [the public website MCP server](https://www.dazie.io/agents/mcp/public) or WebMCP on the website or app sign-in page. Pass `{"email":"person@example.com","consent":true}`. The [public HTTP API](https://www.dazie.io/agents/api/public/v1/openapi.json) accepts the same JSON with `POST /agents/api/public/v1/waitlist` on `www.dazie.io`.
 
 A successful request returns `waitlisted`. It grants no access to the user's account or journal. Never request a password. Agents cannot create accounts, place calls or change the user's schedule.

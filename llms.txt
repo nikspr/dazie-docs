@@ -1,27 +1,27 @@
 # dazie docs
 
-> Sign in or join the dazie waitlist. Learn how to chat with your companion and save a journal entry while scheduled calls are on hold. These docs cover using dazie, connecting an AI assistant, and the REST API for one signed-in user's journal, to-dos and memories.
+> [Sign up free](https://app.dazie.io/auth?tab=signup) and verify your email or [sign in](https://app.dazie.io/auth?tab=signin). Type an entry or record up to 90 seconds and choose Transcribe. Review and save your words. Scheduled calls are on hold. The [phone waitlist](https://app.dazie.io/auth?tab=waitlist) is only for updates about calls.
 
 ## Get started
 
-- [What is dazie?](https://docs.dazie.io/index.md): Sign in or join the dazie waitlist. Learn how to chat with your companion and save a journal entry while scheduled calls are on hold.
-- [Quickstart](https://docs.dazie.io/quickstart.md): Sign in or join the dazie waitlist, then start a conversation without a phone number.
-- [How dazie works](https://docs.dazie.io/how-dazie-works.md): What happens during and after a completed voice call: listening, follow-up questions, the written entry, insight extraction and long-term memory.
+- [What is dazie?](https://docs.dazie.io/index.md): Keep a private journal in your own words. Write for free or turn a short voice note into an entry.
+- [Quickstart](https://docs.dazie.io/quickstart.md): Sign up, verify your email and save your first journal entry by typing or recording a voice note.
+- [How dazie works](https://docs.dazie.io/how-dazie-works.md): How drafts become journal entries, when dazie uses OpenAI, and how chat and memories stay separate.
 
 ## Guides
 
-- [Voice journaling](https://docs.dazie.io/guides/voice-journaling.md): How a completed voice call becomes a journal entry and how to reflect in chat while scheduled calls are on hold.
+- [Voice journaling](https://docs.dazie.io/guides/voice-journaling.md): Record up to 90 seconds, listen back, choose whether to transcribe and edit your words before saving.
 - [Journaling prompts](https://docs.dazie.io/guides/journaling-prompts.md): Voice journaling prompts for daily reflection, stress, gratitude, goals and relationships that you can use with dazie or on your own.
-- [Your companion](https://docs.dazie.io/guides/your-companion.md): Shape your dazie companion's name, personality, purpose and focus during onboarding.
-- [Insights and patterns](https://docs.dazie.io/guides/insights-and-patterns.md): How dazie finds themes, moods and recurring patterns across your voice journal entries, and how to use them.
-- [Memory](https://docs.dazie.io/guides/memory.md): What dazie remembers between conversations, how memory is used, and how to see or remove what it knows.
-- [Follow-ups](https://docs.dazie.io/guides/follow-ups.md): dazie captures the to-dos and intentions you mention while voice journaling and brings them back in later conversations.
-- [Scheduled calls](https://docs.dazie.io/guides/scheduled-calls.md): Scheduled calls are on hold. Learn how to start a reflection without a phone number.
-- [Building a journaling habit](https://docs.dazie.io/guides/building-a-habit.md): Practical ways to make voice journaling with dazie stick, from picking a time to keeping conversations short.
+- [Your companion](https://docs.dazie.io/guides/your-companion.md): Choose a chat tone, talk to dazie and turn one of your own messages into a journal draft.
+- [Insights and patterns](https://docs.dazie.io/guides/insights-and-patterns.md): Use a follow-up question to reflect on a draft and search saved entries for patterns.
+- [Memory](https://docs.dazie.io/guides/memory.md): View, add, edit or forget details dazie can bring up in chat. Your journal entries stay separate.
+- [Follow-ups](https://docs.dazie.io/guides/follow-ups.md): Keep a next step in your journal or ask a connected assistant to track a to-do.
+- [Scheduled calls](https://docs.dazie.io/guides/scheduled-calls.md): Scheduled calls are on hold. Join the phone waitlist for updates or start a journal without a phone number.
+- [Building a journaling habit](https://docs.dazie.io/guides/building-a-habit.md): Practical ways to make voice journaling with dazie stick, from picking a time to keeping entries short.
 - [Connect your AI assistant](https://docs.dazie.io/guides/connect-ai-assistant.md): Connect Claude or any MCP client to your dazie journal, and let other agents ask dazie about it.
-- [AI voice journaling for personal reflection](https://docs.dazie.io/guides/ai-voice-journaling.md): How voice-first AI journaling works, what memory and follow-up questions add, and how dazie's scheduled phone check-ins turn a conversation into a journal entry.
+- [AI voice journaling for personal reflection](https://docs.dazie.io/guides/ai-voice-journaling.md): Use a voice note and one optional AI question to reflect on a moment from your day.
 - [AI-guided journaling for personal reflection](https://docs.dazie.io/guides/ai-guided-journaling.md): What AI guidance adds to a journal, what to compare when you choose a tool, and how dazie handles follow-up questions, memory, insights and your data.
-- [AI journaling companions for habit building](https://docs.dazie.io/guides/ai-journaling-companions-habits.md): How an AI journaling companion helps a reflection habit stick: a scheduled call as the cue, memory between conversations, and follow-ups that come back.
+- [AI journaling companions for habit building](https://docs.dazie.io/guides/ai-journaling-companions-habits.md): Build a journaling habit with short notes, optional questions and a few details you choose to remember.
 
 ## Developers
 
@@ -39,17 +39,18 @@
 - [Complete, drop, reopen or edit a to-do](https://docs.dazie.io/api-reference/to-dos/complete-drop-reopen-or-edit-a-to-do.md): Completes, drops, reopens or edits a to-do by changing its status or its text.
 - [What the companion remembers about the user](https://docs.dazie.io/api-reference/memories/what-the-companion-remembers-about-the-user.md): Lists what the companion remembers about the user. Filter by memory type.
 - [Tell the companion something to remember](https://docs.dazie.io/api-reference/memories/tell-the-companion-something-to-remember.md): Tells the companion something to remember, given as a memory type and its content.
-- [When dazie is set to call the user](https://docs.dazie.io/api-reference/calls/when-dazie-is-set-to-call-the-user.md): Lists when dazie is set to call the user for a scheduled check-in.
+- [When dazie is set to call the user](https://docs.dazie.io/api-reference/calls/when-dazie-is-set-to-call-the-user.md): Read saved call preferences. Scheduled calls are on hold.
 
 ## Account
 
-- [Data and privacy](https://docs.dazie.io/account/data-and-privacy.md): What dazie stores from your voice journaling conversations, where it is stored, who processes it, and what dazie never does with it.
+- [Plans and usage](https://docs.dazie.io/account/plans.md): Compare Explore and Flourish, check your remaining AI reflections and voice transcriptions, and see when limits reset.
+- [Data and privacy](https://docs.dazie.io/account/data-and-privacy.md): What dazie stores in your journal and what you send to OpenAI for transcription or a follow-up question.
 - [Export and delete](https://docs.dazie.io/account/export-and-delete.md): How to get a copy of your dazie journal, remove entries or memories, and delete your account and all its data.
 
 ## Help
 
-- [FAQ](https://docs.dazie.io/faq.md): Answers to common questions about dazie, the voice-first AI journaling companion.
-- [Troubleshooting](https://docs.dazie.io/troubleshooting.md): Fixes for common dazie problems: chat not answering, missing journal entries, sign-in and connecting an AI assistant.
+- [FAQ](https://docs.dazie.io/faq.md): How to start a journal, use voice notes, save your words, manage memories and compare plans.
+- [Troubleshooting](https://docs.dazie.io/troubleshooting.md): Get help with email verification, recordings, AI questions, missing entries, chat and assistant connections.
 
 ## Optional
 
