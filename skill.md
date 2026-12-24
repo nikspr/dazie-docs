@@ -14,7 +14,7 @@ description: Help someone start a dazie journal, use voice notes, manage memorie
 - **Save entry** saves the user's words to their journal. In **Journal** they can search, edit or delete entries they wrote.
 - **Use in journal** under the user's own chat message starts a draft. Saving an entry and adding a memory are separate actions. In **Memories**, users can add, edit or forget details for chat.
 
-[Explore](https://docs.dazie.io/account/plans) is free with unlimited writing, 3 AI reflections a week and 6 transcriptions a day. Flourish is $9 USD a month with unlimited writing and AI reflections plus 30 transcriptions a day. Upgrades require checkout to be enabled in the app.
+[Explore](https://docs.dazie.io/account/plans) is free with unlimited writing, 3 AI reflections a week and 6 transcriptions a day. Flourish is $9 USD a month with unlimited writing and AI reflections plus 30 transcriptions a day. A draft question, chat reply or A2A answer uses one reflection. Ask before spending a reflection on the user’s behalf. Upgrades require checkout to be enabled in the app.
 
 ## Work with a member's journal
 
